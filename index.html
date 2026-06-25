@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<header>
+	<style> <.marcas{background: black; overflow: hidden; white-space: nowrap; padding: 10px;}
+	.marcas p{display: inline-block;animation:mover linear infinite; font-weight: bold;}
+	@keyframes mover{from{transform: translateX(100%);}to{transform: translateX(-100%);}}
+</style>
+<tittle style=font-size:80px;><CENTER> GLOW BEAUTY</tittle></CENTER>
+<body bgcolor="#fbe3e3">
+<div>
+<center> 
+					<nav style="font-size:25px;background:black; padding:10px;">
+						<center>
+    <a href="Glow Beauty.html"style="color:white;margin-right:40px;">Inicio</a> 
+    <a href="Maquillaje.html"style="color:white;margin-right:40px;">Maquillaje</a>
+    <a href="Contacto.html"style="color:white;margin-right:40px;">Contacto</a>
+</nav></center>
+<img id="slider" src="D:/Pagina web. Glow Beauty/imagenes/imagen1.jpeg" width="100%px"; height:250px; object-fit: cover;>
+<script>
+let imagenes = ["D:/Pagina web. Glow Beauty/imagenes/imagen2.jpeg" ];let i = 0;
+setInterval(function(){i++;
+if(i >= imagenes.length){i = 0;}
+document.getElementById("slider").src = imagenes[i];},8000);
+</script>
+<style> .barra{width:100%; height:40px;border:2px solid #d48fb3;overflow:hidden;display:flex;align-items:center;background:#fff0f5;}
+.texto{white-space:nowrap;font-size:24px;font-weight:bold;color:#d63384;animation:mover 15s linear infinite;}
+@keyframes mover{from{transform:translateX(100%);}to{transform: translateX(-100%);}}</style>
+<div class="barra">
+    <div class="texto">✨ Glow Beauty ✨ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✨ Glow Beauty ✨ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✨ Glow Beauty ✨ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✨ Glow Beauty ✨
+    </div>
+</div>
+<h1><center style=font-size:30px;>MAS VENDIDOS</h1></center>
+
+<style>.productos{ display:flex;justify-content:center;gap:25px;flex-wrap:wrap;margin-top:40px;}
+.producto{width:260px;background:white;border-radius:10px;text-align:center;padding-bottom:20px;box-shadow:0 2px 8px rgba(0,0,0,0.15);}
+.producto img{width:100%;height:220px;object-fit:cover;border-top-left-radius:10px;border-top-right-radius:10px;}
+.producto h3{margin-top:15px;font-size:20px;}
+
+.precio{font-size:28px;color:#999;margin:15px 0;}
+.producto button{background:#1f2b4d;color:white;border:none;padding:10px 20px;border-radius:5px;cursor:pointer;}
+.producto button:hover{background:#30406d;}
+.estrellas{text-align:center; font-size:25px; margin:10px 0;}</style>
+
+<script>
+function mostrar1(){let info=document.getElementById("info1"); if(info.style.display=="none"){info.style.display="block";}else{info.style.display="none";}}
+function mostrar2(){let info=document.getElementById("info2"); if(info.style.display=="none"){info.style.display="block";}else{info.style.display="none";}}
+function mostrar3(){let info=document.getElementById("info3"); if(info.style.display=="none"){info.style.display="block";}else{info.style.display="none";}}
+function mostrar4(){let info=document.getElementById("info4"); if(info.style.display=="none"){info.style.display="block";}else{info.style.display="none";}}
+</script>
+
+<section class="productos">
+
+    <div class="producto">
+        <img src="D:/Pagina web. Glow Beauty/imagenes/labial.jpeg" alt="Labial">
+        <h3>Labial Matte</h3>
+        <p class="precio">$200</p>
+        <p class="estrellas">★★★★★</p>
+        <button onclick="mostrar1()">Ver Detalles</button>
+        <div id="info1"style="display: none;"> <p style=font-size:20px;>Labial de larga duración</p> <p style=font-size:20px;> Acabado matte.</p> <p style=font-size:20px;> Disponible en 3 tonos: Rojo, Cafe y Rosa.</p></div>
+    </div>
+
+    <div class="producto">
+        <img src="D:/Pagina web. Glow Beauty/imagenes/Rubor.jpeg" alt="Rubor">
+        <h3>Rubor Bissú</h3>
+        <p class="precio">$85</p>
+        <p class="estrellas">★★★★☆</p>
+        <button onclick="mostrar2()">Ver Detalles</button>
+        <div id="info2"style="display: none;"> <p style=font-size:20px;>Rubor bissú 05 Durazno</p><p style=font-size:20px;> pigmentación intensa</p> <p style=font-size:20px;> Acabado matte y textura suave </p></div>
+    </div>
+
+    <div class="producto">
+        <img src="D:/Pagina web. Glow Beauty/imagenes/Polvo.jpeg" alt="Polvos">
+        <h3>Polvo Compacto</h3>
+        <p class="precio">$214</p>
+        <p class="estrellas">★★★★★</p>
+        <button onclick="mostrar3()">Ver Detalles</button>
+        <div id="info3"style="display: none;"> <p style=font-size:20px;>Color bubblegum</p><p style=font-size:20px;> Larga duración</p> <p style=font-size:20px;> Aspecto más suave</p></div>
+    </div>
+
+    <div class="producto">
+        <img src="D:/Pagina web. Glow Beauty/imagenes/Maquillaje.jpeg" alt="Maquillaje">
+        <h3>Maquillaje Compacto</h3>
+        <p class="precio">$190</p>
+        <p class="estrellas">★★★★★</p>
+        <button onclick="mostrar4()">Ver Detalles</button>
+        <div id="info4"style="display: none;"> <p style=font-size:20px;>Tono 10 Honey</p><p style=font-size:20px;> Acabado matte</p> <p style=font-size:20px;>Disimula lineas de expresión</p></div>
+    </div>
+</section>
+<br>
+<h2 style=font-size:40px;><center> Marcas Vendidas </h2></center>
+<style> 
+	.marcas{display: flex;justify-content: center;gap: 100px;margin: 30px 0;}
+	.marca img{width: 250px;}
+</style>
+<div class="marcas">
+	<div class="marca">
+<img src="D:/Pagina web. Glow Beauty/imagenes/sheglam.jpeg">
+<img src="D:/Pagina web. Glow Beauty/imagenes/bissu.jpeg">
+    </div>
+</div>
+
+<style>
+	footer{background:black;color: white;display: flex;justify-content: space-around;padding: 40px;margin-top: 50px;}
+</style>
+
+<footer>
+	<div class="INFORMES">
+		<h3 style=font-size:30px;><center>INFORMES</h3></center>
+		<details>
+      <summary style="font-size: 20px; cursor: pointer;"> Terminos y Condiciones</summary>   
+      <p style=font-size:20px;> Todos los productos están sunjetos a disponibilidad</p> 
+      <p style=font-size:20px;>Los precios pueden cambiar sin previo aviso</p>  
+        </details>
+        <details>
+            <summary style="font-size:20px;cursor: pointer;">Preguntas Frecuentes</summary>
+        <p style=font-size:20px;><b>¿Los productos son originales?</p></b>
+        <p style=font-size:20px;>Sí, todos nuestros productos son originales</p>
+        <p style=font-size:20px;><b>¿Qué metodos de pagos aceptan?</p></b>
+        <p style=font-size:20px;>Aceptamos trajeta, efectivo y transferencia</p>
+        <p style=font-size:20px;><b>¿Puedo hacer cambio de un producto?</p></b>
+        <p style=font-size:20px;>Sí, dentro de los primeros 5 días despues de recibirlo</p>
+        </details>
+
+	<div class="Categorias">
+		<h3 style=font-size:30px;>CATEGORIAS</h3>
+		<p style=font-size:20px;>Maquillaje:</p>
+		<p style=font-size:20px;>Cara</p>
+        <p style=font-size:20px;>Labios</p>
+        <p style=font-size:20px;>Ojos</p>
+	</div>
+</footer>
+<style>
+.whatsapp{ position:fixed; bottom:20px; right:20px; width:70px; height:70px; background:#25D366; border-radius:50%; display:flex; justify-content:center; align-items:center; box-shadow:0 4px 10px rgba(0,0,0,0.3);}
+.whatsapp img{ width:40px; height:40px;}
+</style>
+<a href="https://wa.me/524191390644" class="whatsapp">
+    <img src="D:/Pagina web. Glow Beauty/imagenes/what.jpeg" alt="WhatsApp">
+</a>
+
+</body>
+</head>
+</html>
